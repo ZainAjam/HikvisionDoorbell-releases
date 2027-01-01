@@ -2,11 +2,10 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v0.6.1](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.6.1)
+**Latest release:** [v0.6.2](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.6.2)
 
-## What's New in v0.6.1
-- **Updated launcher icon**: Full-bleed magenta-pink, electric blue-indigo, and coral-red gradient with a compact centered doorbell.
-- **Cleaner ongoing call notification**: Single icon with no overlapping badge, no blank third row, ticking timer, and **Hang up** only.
+## What's New in v0.6.2
+- **Live Notification status-bar chip**: Restores Android 16 promoted Live Notification chip support on the clean single-icon ongoing call notification (**Hang up** only, no overlapping badge, no blank third row).
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
