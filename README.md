@@ -2,13 +2,11 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v0.6.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.6.0)
+**Latest release:** [v0.6.1](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.6.1)
 
-## What's New in v0.6.0
-- **Android Auto & Telecom calling**: Native incoming call popup on Android Auto with hands-free car Bluetooth audio and keypad **`1#` / `2#`** relay triggers, plus a dedicated **Hik-Doorbell** car app (**Live View** audio + Relays 1/2 and **Missed Calls**). Enable **Unknown sources** in Android Auto Developer settings for sideloaded installs.
-- **`deviceBusy` reliability fixes**: Automatic retry when the doorbell briefly reports `deviceBusy`, plus a guard preventing audio from opening when `answer` fails.
-- **Refined launcher icon**: Symmetric rose-pink-to-crimson gradient with a smaller centered doorbell.
-- **Cleaner live call notification**: Single app icon (no overlapping badge) and **Hang up** action only.
+## What's New in v0.6.1
+- **Updated launcher icon**: Full-bleed magenta-pink, electric blue-indigo, and coral-red gradient with a compact centered doorbell.
+- **Cleaner ongoing call notification**: Single icon with no overlapping badge, no blank third row, ticking timer, and **Hang up** only.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
