@@ -2,13 +2,12 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v0.5.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.5.0)
+**Latest release:** [v0.5.1](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.5.1)
 
-## What's New in v0.5.0
-- Renamed to **Hik-Doorbell** with a new shieldless launcher icon featuring a larger doorbell unit (camera lens and illuminated bell button).
-- Replaced "Send test push" with **Test connection** in Settings (tests both local and remote broker URLs and shows a Toast).
-- Fixed silent Live View / in-call door audio (`CallAudioRouter`, transient AudioFocus, routing re-assertion, gentle incoming door boost, and low-volume hint).
-- Added in-call audio output switcher (**Speaker / Earpiece / Bluetooth**) and ear proximity blackout (raising to ear switches to Earpiece; lowering restores the screen without changing the selected output).
+## What's New in v0.5.1
+- **Red-background launcher icon**: Vibrant Hikvision crimson-red background for sharper contrast on Android launchers.
+- **Samsung One UI Dialer-style call controls**: Dedicated 4-button frosted card for **Mute / Muted**, **Speaker**, **Earpiece**, and dynamic **Bluetooth** with unmistakable active highlights and `MM:SS` dialer timer.
+- **Live ongoing call notification**: Calls and Live View talk keep running in the background as a live `CallStyle` ongoing notification with ticking timer and direct **Speaker**, **Mute**, and **Hang Up** shortcuts.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
