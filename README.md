@@ -2,12 +2,10 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v0.8.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.8.0)
+**Latest release:** [v0.8.1](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.8.1)
 
-## What's New in v0.8.0
-- **CallStyle & Live Notification restored**: Ongoing call notifications now show a clean bell avatar with the app icon badge, your connection mode (`Home Direct` or `Away Relay`) on line 3, **Hang up** only, and status-bar Live Notification promotion.
-- **Active-call Back button guard & Hang-up exit**: Pressing Back during an active call keeps the call screen open, and hanging up from the notification, call screen, or PiP disconnects and closes the call screen.
-- **Selectable PiP relay action**: Choose whether **Relay 1** or **Relay 2** appears alongside **Mute** and **Hang up** inside the Picture-in-Picture window under **Settings -> Preferences**.
+## What's New in v0.8.1
+- **Notification bell avatar fix**: Scaled and shifted the white bell icon inside the `CallStyle` ongoing call notification avatar so the app icon badge no longer covers it.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
