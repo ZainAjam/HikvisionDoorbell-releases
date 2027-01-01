@@ -2,12 +2,12 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v0.7.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.7.0)
+**Latest release:** [v0.8.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.8.0)
 
-## What's New in v0.7.0
-- **Picture-in-Picture (PiP) video window**: Enabled by default (toggle in Settings). Switch apps during a call (e.g. to grab a delivery code) while keeping the live doorbell video floating in the corner with **Mute**, **Hang up**, **Relay 1**, and **Relay 2** icons.
-- **Configurable Call duration timeout**: Set a max call length under **Settings -> Preferences** (default **2 minutes**, range 1-30).
-- **Door audio & UI fixes**: Stopped Android Telecom's initial default state from pulling call audio off Speakerphone, and removed redundant `"Two-way audio OFF"` / `"Two-way audio stopped"` texts.
+## What's New in v0.8.0
+- **CallStyle & Live Notification restored**: Ongoing call notifications now show a clean bell avatar with the app icon badge, your connection mode (`Home Direct` or `Away Relay`) on line 3, **Hang up** only, and status-bar Live Notification promotion.
+- **Active-call Back button guard & Hang-up exit**: Pressing Back during an active call keeps the call screen open, and hanging up from the notification, call screen, or PiP disconnects and closes the call screen.
+- **Selectable PiP relay action**: Choose whether **Relay 1** or **Relay 2** appears alongside **Mute** and **Hang up** inside the Picture-in-Picture window under **Settings -> Preferences**.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
