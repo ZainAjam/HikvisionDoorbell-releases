@@ -2,7 +2,7 @@
 
 APK downloads for the **Doorbell Ringer** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v0.4.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.4.0)
+**Latest release:** [v0.4.1](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.4.1)
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
