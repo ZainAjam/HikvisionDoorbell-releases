@@ -2,13 +2,11 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v1.2.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.0)
+**Latest release:** [v1.2.1](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.1)
 
-## What's New in v1.2.0
-- **PIN Codes fixes & defaults**: Sort and group preferences now save automatically (default: **Group: On**, **Sort: Person ID**). Create PIN popup order is now **Long-life PIN** → **Temporary PIN** → **One-time PIN**.
-- **Fixed `"invalid content"` PIN error**: Broker `v0.7.2` now sends complete `UserInfo` payloads with DS-KV6124-compatible `RightPlan` format.
-- **Landscape Live View video fix**: Fixed rotation reload and dynamic video surface resizing so landscape Live View displays the full-height centered camera feed cleanly.
-- **Call History `All` tab & date grouping**: Added an **All** tab and grouped history items under descending date headers (**Today**, **Yesterday**, date).
+## What's New in v1.2.1
+- **Full broker test rings**: Answering a test ring pushed from **Hik Doorbell Broker** now verifies the phone's device token (catching invalid/revoked tokens immediately) and runs full two-way audio and microphone without ringing or hanging up the physical doorbell.
+- Includes all fixes from **v1.2.0** (PIN Codes saved defaults & `RightPlan` fix, landscape Live View video fix, Call History `All` tab & date grouping).
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
