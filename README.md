@@ -2,11 +2,12 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v1.2.1](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.1)
+**Latest release:** [v1.2.2](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.2)
 
-## What's New in v1.2.1
-- **Full broker test rings**: Answering a test ring pushed from **Hik Doorbell Broker** now verifies the phone's device token (catching invalid/revoked tokens immediately) and runs full two-way audio and microphone without ringing or hanging up the physical doorbell.
-- Includes all fixes from **v1.2.0** (PIN Codes saved defaults & `RightPlan` fix, landscape Live View video fix, Call History `All` tab & date grouping).
+## What's New in v1.2.2
+- **Fixed `Invalid or revoked device token.` when answering calls**: Fixed `BrokerClient.answerCall()` so it properly sends `Authorization: Bearer <token>` and `Content-Type: application/json; charset=utf-8`.
+- **Always broker video fan-out**: Paired phones now always stream video through the broker's `go2rtc` relay so the doorbell only serves **1 RTSP stream**, avoiding the DS-KV6124's 2-stream limit when 3+ phones ring or view at once.
+- Includes all features from **v1.2.1** (full broker test rings with token check & two-way audio) and **v1.2.0**.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
