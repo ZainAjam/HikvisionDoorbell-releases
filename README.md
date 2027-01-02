@@ -2,11 +2,11 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v1.2.7](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.7)
+**Latest release:** [v1.2.8](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.8)
 
-## What's New in v1.2.7
-- **Removed unused Android Auto & Telecom components**: Cleaned out `auto/` (`androidx.car.app`), `telecom/` (`MANAGE_OWN_CALLS`), and `automotive_app_desc.xml` after dropping Android Auto compatibility. All core features (including `CallStyle` incoming & ongoing notifications, video, two-way audio, relays, Call History, PIN Codes, and PiP) remain intact.
-- **Pairs with broker `v0.7.11`**: Adds multi-select checkboxes, **`Send test push to selected (N)`**, and a wider single-row **Order** column in **Paired Devices**.
+## What's New in v1.2.8
+- **Delete individual Call History items**: Each call row now has a delete button with confirmation dialog that removes the record and snapshot from both the broker (`v0.7.14`) and local device cache.
+- **First Live View startup fix**: Warms up `LibVLC` immediately after pairing and adds a `7 s` first-frame watchdog retry so cold streams automatically reconnect without needing to back out and reopen.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
