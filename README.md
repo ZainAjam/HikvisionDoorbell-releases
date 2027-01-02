@@ -2,12 +2,13 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v1.1.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.1.0)
+**Latest release:** [v1.2.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.0)
 
-## What's New in v1.1.0
-- **Unlock moved to PIN Codes only**: Removed the app-launch lock; phone unlock (biometric or device PIN) is now required **every time** you open **PIN Codes**.
-- **PIN Codes UX upgrades**: Added a floating `+` action button to choose **Long-life**, **One-time**, or **Temporary** PINs, permanent labels above every form field, editable **Person ID** (e.g. `R01`, `R02`), sorting by **Name** or **Person ID**, and **Group by access** (`Both`, `Full Trigger only`, `Partial Trigger only`).
-- **Full-height landscape Live View + tap-to-hide**: In landscape mode, the camera feed fills the entire vertical height with overlaid controls; tap the feed to smoothly hide/show all buttons and text.
+## What's New in v1.2.0
+- **PIN Codes fixes & defaults**: Sort and group preferences now save automatically (default: **Group: On**, **Sort: Person ID**). Create PIN popup order is now **Long-life PIN** → **Temporary PIN** → **One-time PIN**.
+- **Fixed `"invalid content"` PIN error**: Broker `v0.7.2` now sends complete `UserInfo` payloads with DS-KV6124-compatible `RightPlan` format.
+- **Landscape Live View video fix**: Fixed rotation reload and dynamic video surface resizing so landscape Live View displays the full-height centered camera feed cleanly.
+- **Call History `All` tab & date grouping**: Added an **All** tab and grouped history items under descending date headers (**Today**, **Yesterday**, date).
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
