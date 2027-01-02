@@ -2,12 +2,11 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v1.2.3](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.3)
+**Latest release:** [v1.2.4](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.4)
 
-## What's New in v1.2.3
-- **Clear audio-owner feedback**: When another phone already holds the doorbell's audio channel, test calls immediately show **`Sound in use by <device name>`** (and `TalkSession` falls back to **`Sound in use by another device`**) instead of timing out with `Sound failed: timeout`.
-- **Simulated physical press on "Send test push to all"** (with broker `v0.7.5`): Answering a test ring on one phone now stops ringing on all other phones without touching the physical doorbell.
-- **MPEG-TS software decoding**: Switched relayed `https-ts` decoding to software decode so mid-GOP joins (3+ phones watching) never lock hardware decoders into a blank frame.
+## What's New in v1.2.4
+- **Sequential two-way audio auth**: Connects `GET audioData` before `PUT audioData` so the doorbell never receives two overlapping digest-auth handshakes (`Can't hear the door: the doorbell rejected the user name or password`).
+- **Pairs with broker `v0.7.8`**: Adds `Cache-Control: no-store` on the broker Ingress page so drag-and-drop notification ordering and future UI updates appear immediately without a hard refresh.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
