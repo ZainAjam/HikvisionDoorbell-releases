@@ -2,12 +2,12 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v0.9.1](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.9.1)
+**Latest release:** [v1.0.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.0.0)
 
-## What's New in v0.9.1
-- **Speaker ON/OFF toggle**: Pressing **Speaker** during a call now toggles loudspeaker on and off with a clear white highlight when on.
-- **Animated buttons box**: In non-talk mode, the control box shrinks neatly around **Relay 1 / Start talk / Relay 2** (bottom pinned, camera feed never moves). When talk starts, the box smoothly animates upwards as **Mute / Speaker / Bluetooth** fade into place.
-- **Samsung dialer green**: Updated the **Start talk** button to Samsung One UI's dialer green (`#00B75A`).
+## What's New in v1.0.0
+- **Keypad PIN Codes manager**: New **PIN Codes** button on the Home screen backed by **Hik Doorbell Broker `v0.7.0`**. Create **long-life**, **temporary**, or **one-time** PINs (`4–8` digits, random 6-digit generator, per-door access), reveal/hide, copy/share, edit, and delete PINs with automatic expiry cleanup.
+- **Biometric App Lock**: Protects the app with fingerprint/face/device PIN (re-locks after 15 s in background) while **never blocking incoming doorbell rings**.
+- **False low-volume toast fix**: Stopped the false `"Call volume is low"` warning on Samsung One UI when starting a call at max volume.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
