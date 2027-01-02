@@ -2,10 +2,10 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v0.8.1](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.8.1)
+**Latest release:** [v0.8.2](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.8.2)
 
-## What's New in v0.8.1
-- **Notification bell avatar fix**: Scaled and shifted the white bell icon inside the `CallStyle` ongoing call notification avatar so the app icon badge no longer covers it.
+## What's New in v0.8.2
+- **Cleaner ongoing call notification title**: Appends `"Doorbell"` to the device name (e.g., `Driveway Gate Doorbell`) next to the call timer, and removes the inline `setVerificationText` label from line 1.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
