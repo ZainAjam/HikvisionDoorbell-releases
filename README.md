@@ -2,12 +2,10 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v1.0.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.0.0)
+**Latest release:** [v1.0.1](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.0.1)
 
-## What's New in v1.0.0
-- **Keypad PIN Codes manager**: New **PIN Codes** button on the Home screen backed by **Hik Doorbell Broker `v0.7.0`**. Create **long-life**, **temporary**, or **one-time** PINs (`4–8` digits, random 6-digit generator, per-door access), reveal/hide, copy/share, edit, and delete PINs with automatic expiry cleanup.
-- **Biometric App Lock**: Protects the app with fingerprint/face/device PIN (re-locks after 15 s in background) while **never blocking incoming doorbell rings**.
-- **False low-volume toast fix**: Stopped the false `"Call volume is low"` warning on Samsung One UI when starting a call at max volume.
+## What's New in v1.0.1
+- **Hotfix — launch crash on secured phones**: Added the missing `android.permission.USE_BIOMETRIC` permission and a safe fallback to device credential unlock so biometric app lock works cleanly without crashing on launch.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
