@@ -2,12 +2,12 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v1.2.2](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.2)
+**Latest release:** [v1.2.3](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.3)
 
-## What's New in v1.2.2
-- **Fixed `Invalid or revoked device token.` when answering calls**: Fixed `BrokerClient.answerCall()` so it properly sends `Authorization: Bearer <token>` and `Content-Type: application/json; charset=utf-8`.
-- **Always broker video fan-out**: Paired phones now always stream video through the broker's `go2rtc` relay so the doorbell only serves **1 RTSP stream**, avoiding the DS-KV6124's 2-stream limit when 3+ phones ring or view at once.
-- Includes all features from **v1.2.1** (full broker test rings with token check & two-way audio) and **v1.2.0**.
+## What's New in v1.2.3
+- **Clear audio-owner feedback**: When another phone already holds the doorbell's audio channel, test calls immediately show **`Sound in use by <device name>`** (and `TalkSession` falls back to **`Sound in use by another device`**) instead of timing out with `Sound failed: timeout`.
+- **Simulated physical press on "Send test push to all"** (with broker `v0.7.5`): Answering a test ring on one phone now stops ringing on all other phones without touching the physical doorbell.
+- **MPEG-TS software decoding**: Switched relayed `https-ts` decoding to software decode so mid-GOP joins (3+ phones watching) never lock hardware decoders into a blank frame.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
