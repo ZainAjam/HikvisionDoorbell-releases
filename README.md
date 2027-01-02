@@ -2,11 +2,11 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v1.2.5](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.5)
+**Latest release:** [v1.2.6](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.6)
 
-## What's New in v1.2.5
-- **Reliable in-call relays**: When tapping Relay 1 or Relay 2 during an active call (or Live View talking), the app briefly pauses two-way audio, fires the relay through the broker, and automatically resumes audio (video and call timer stay uninterrupted).
-- **Pairs with broker `v0.7.9`**: Displays **`Doorbell: Active call (polling paused)`** with the active device name instead of `unreachable` while two-way audio is open.
+## What's New in v1.2.6
+- **Android Auto incoming call & `IOT` API level update**: Upgraded incoming ring notifications to `Notification.CallStyle.forIncomingCall(...)` on Android 12+ so head units can bridge incoming doorbell calls natively, and bumped `androidx.car.app.minCarApiLevel` to `6` for `category.IOT` compatibility.
+- Includes all fixes from **v1.2.5** (reliable in-call relays with brief audio pause/resume, paired with broker `v0.7.10`).
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
