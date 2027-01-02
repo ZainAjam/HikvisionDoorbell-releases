@@ -2,11 +2,12 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v1.2.9](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.2.9)
+**Latest release:** [v1.3.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v1.3.0)
 
-## What's New in v1.2.9
-- **Added `Reject all` button**: On both portrait and landscape ringing screens, **Reject** now stops ringing on **this device only**, while **`Reject all`** stops ringing on **all paired devices** (and rejects the doorbell on real calls; skips the door on test rings with broker `v0.7.15`).
-- **Pairs with broker `v0.7.15`**: Also adds a **`Rename`** button for paired devices in the broker Web UI.
+## What's New in v1.3.0
+- **`Reject all` in ringing notification**: Added **`Reject all`** directly to the incoming call notification alongside **Answer** and **Reject**.
+- **Configurable ring duration (default `30 s`)**: Honors `ring_timeout_seconds` (`10–120 s`) from **Hik Doorbell Broker `v0.7.16`** **Runtime Settings**.
+- **Missed & rejected call notifications**: Shows a tappable notification for missed calls or calls rejected by another device that opens **Call History** directly to the matching tab with that entry highlighted.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
