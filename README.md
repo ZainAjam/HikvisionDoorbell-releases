@@ -2,10 +2,13 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v0.8.4](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.8.4)
+**Latest release:** [v0.9.0](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.9.0)
 
-## What's New in v0.8.4
-- **Redesigned call & Live View layout**: Combined **Mute / Speaker / Earpiece / Bluetooth** and **Relay 1 / Start or Stop talk / Relay 2** into one rounded control box, moved the `"Mic muted/live · Speaker"` pill to the top center, moved yellow feedback text above the buttons box, and vertically centered the camera feed between them for both active calls and Live View.
+## What's New in v0.9.0
+- **Shared Call History with snapshots**: Renamed **Missed Calls** to **Call History** with **Answered**, **Rejected**, and **Missed** tabs synced from the **Hik Doorbell Broker** add-on (`v0.6.0`). Shows which device answered each call and a bell-press camera snapshot thumbnail (tap to enlarge).
+- **Broker retention settings**: Configure `history_retention_days` (default 30) and `snapshot_retention_days` (default 7) in the Home Assistant add-on.
+- **Bluetooth replaces Earpiece** in talk mode (`Mute / Speaker / Bluetooth`), staying visible and dimmed when disconnected (proximity-to-ear auto-earpiece still works).
+- **Steady portrait Live View**: Camera feed stays locked at the talk-mode height when toggling talk on and off.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
