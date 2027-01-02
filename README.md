@@ -2,11 +2,10 @@
 
 APK downloads for the **Hik-Doorbell** Android app (`Android 8+`, `arm64-v8a`).
 
-**Latest release:** [v0.8.3](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.8.3)
+**Latest release:** [v0.8.4](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases/tag/v0.8.4)
 
-## What's New in v0.8.3
-- **PiP video recovery fix**: Switched LibVLC video rendering to `TextureView` and refreshed video layout on PiP exit so closing Picture-in-Picture and returning to the call no longer breaks the video feed.
-- **Sound meter startup fix**: Fixed a race where live sound meters could freeze before two-way audio finished connecting.
+## What's New in v0.8.4
+- **Redesigned call & Live View layout**: Combined **Mute / Speaker / Earpiece / Bluetooth** and **Relay 1 / Start or Stop talk / Relay 2** into one rounded control box, moved the `"Mic muted/live · Speaker"` pill to the top center, moved yellow feedback text above the buttons box, and vertically centered the camera feed between them for both active calls and Live View.
 
 ## Install
 1. Open the [Releases page](https://github.com/ZainAjam/HikvisionDoorbell-releases/releases) and download `DoorbellRinger.apk`.
